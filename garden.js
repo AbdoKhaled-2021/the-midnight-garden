@@ -144,7 +144,9 @@ blow.addEventListener("click", () => {
   wish.classList.add("blown");
   byId("wish-copy").textContent = "I hope this year gives you as much joy as you give me. Happy birthday, my love.";
   blow.hidden = true;
-  byId("back").focus({ preventScroll: true });
+  const extra = byId("extra-surprise");
+  extra.hidden = false;
+  extra.focus({ preventScroll: true });
   ring([523.25, 659.25, 783.99, 987.77, 1046.5]);
   if (!motion.matches) celebrate();
 });

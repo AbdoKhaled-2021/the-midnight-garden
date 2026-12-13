@@ -2,6 +2,8 @@
 
 A static birthday letter with an illustrated night garden, a countdown, and an interactive birthday candle. The birthday starts at midnight in Cairo on December 14, 2026.
 
+The candle reveals a link to [Catch My Heart](fireworks.html), a six-tap birthday game with a fireworks finale.
+
 GitHub Pages serves the files from the root of the default branch. For local preview, run `python -m http.server` in the repository and open the address in a modern browser. Personal copy is encrypted in `gift.bin`. The private gift link supplies the key in its fragment.
 
 The garden illustration was created with the built-in image generation tool. The typefaces are distributed under the licenses in `assets/`.

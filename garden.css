@@ -341,6 +341,7 @@ h1:focus, h2:focus { outline: none; }
 .primary:hover { background: #ffdad9; transform: translateY(-2px); }
 .primary:active, .ink-button:active { transform: translateY(1px); }
 .primary:disabled { cursor: wait; }
+a.primary { text-decoration: none; }
 
 .letter { padding-block: 18px 24px; }
 .stationery {
