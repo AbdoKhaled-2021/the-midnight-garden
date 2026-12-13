@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170e1b">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="A little birthday surprise, tucked away until midnight.">
+  <meta property="og:title" content="The Midnight Garden">
+  <meta property="og:description" content="A little birthday surprise, tucked away until midnight.">
+  <meta property="og:image" content="https://abdokhaled-2021.github.io/the-midnight-garden/assets/share.jpg">
+  <title>The Midnight Garden</title>
+  <link rel="stylesheet" href="garden.css">
+  <script type="module" src="garden.js"></script>
+</head>
+<body>
+  <div class="garden" aria-hidden="true"></div>
+  <div class="fireflies" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="wordmark"><span class="star" aria-hidden="true">✦</span> The Midnight Garden</div>
+    <button class="sound" id="sound" type="button" aria-pressed="false" hidden>
+      <span class="sound-icon" aria-hidden="true">♪</span>
+      <span id="sound-label">Sound off</span>
+    </button>
+  </header>
+  <main id="experience">
+    <section class="arrival scene" id="arrival" aria-labelledby="arrival-title">
+      <div class="arrival-copy">
+        <p class="dedication" id="dedication">A birthday surprise</p>
+        <h1 id="arrival-title" tabindex="-1">A little midnight<br><em>magic.</em></h1>
+      </div>
+      <div class="envelope-stage" aria-hidden="true">
+        <div class="envelope">
+          <span class="envelope-paper"></span>
+          <span class="envelope-fold"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax"><span>♥</span></span>
+        </div>
+      </div>
+      <div class="arrival-actions">
+        <p class="arrival-state" id="arrival-state" role="status">A letter is waiting inside.</p>
+        <div class="countdown" id="countdown" aria-label="Time until the letter opens" hidden>
+          <span><strong id="hours">00</strong><small>Hours</small></span>
+          <i aria-hidden="true"></i>
+          <span><strong id="minutes">00</strong><small>Minutes</small></span>
+          <i aria-hidden="true"></i>
+          <span><strong id="seconds">00</strong><small>Seconds</small></span>
+        </div>
+        <button class="primary" id="open" type="button" hidden>Open your letter <span aria-hidden="true">↗</span></button>
+        <noscript><p class="note">Open this link in a browser with JavaScript to read the letter.</p></noscript>
+      </div>
+    </section>
+    <section class="letter scene" id="letter" aria-labelledby="letter-title" hidden>
+      <article class="stationery">
+        <div class="letter-star" aria-hidden="true">✦</div>
+        <p class="letter-date" id="letter-date">December 14, 2026</p>
+        <h2 id="letter-title" tabindex="-1"></h2>
+        <div class="letter-body" id="letter-body"></div>
+        <p class="signoff" id="signoff"></p>
+        <div class="letter-actions">
+          <button type="button" class="ink-button" id="to-wish">One more thing <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+    </section>
+    <section class="wish scene" id="wish" aria-labelledby="wish-title" hidden>
+      <p class="dedication" id="wish-kicker">A birthday candle for you</p>
+      <h2 id="wish-title" tabindex="-1">Make a <em>wish.</em></h2>
+      <div class="cake-stage" aria-hidden="true">
+        <div class="cake">
+          <span class="plate"></span>
+          <span class="sponge"></span>
+          <span class="icing"></span>
+          <span class="cake-trim"></span>
+          <span class="candle"></span>
+          <span class="glow"></span>
+          <span class="flame"></span>
+          <span class="smoke"></span>
+        </div>
+      </div>
+      <p class="wish-copy" id="wish-copy" role="status">Take a second. Make it a good one.</p>
+      <button class="primary" id="blow" type="button">Blow out the candle <span aria-hidden="true">✧</span></button>
+      <button class="quiet" id="back" type="button">Read the letter again</button>
+    </section>
+  </main>
+  <footer class="footer"><span aria-hidden="true">✧</span><span>Made for one person.</span><span aria-hidden="true">✧</span></footer>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>
