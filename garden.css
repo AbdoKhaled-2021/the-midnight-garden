@@ -371,8 +371,7 @@ h1:focus, h2:focus { outline: none; }
 .letter h2 { font: 500 clamp(2.9rem, 8vw, 5rem) / .98 var(--serif); letter-spacing: -.055em; }
 .letter-body { display: grid; gap: .85em; margin-top: 24px; text-align: start; font: 600 clamp(1.16rem, 3vw, 1.36rem) / 1.43 var(--serif); }
 .signoff { margin-top: 20px; text-align: start; color: #853f54; font: italic 600 1.56rem / 1.05 var(--serif); white-space: pre-line; }
-.letter-body:lang(ar) { font: 500 clamp(1.19rem, 3vw, 1.38rem) / 1.6 "Noto Naskh Arabic", serif; }
-.signoff:lang(ar) { font: 600 1.38rem / 1.36 "Noto Naskh Arabic", serif; }
+.letter-body:lang(ar) { font: 500 clamp(1.19rem, 3vw, 1.38rem) / 1.6 "Noto Naskh Arabic", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", serif; }
 .letter-actions { margin-top: 26px; }
 
 .ink-button {

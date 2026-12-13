@@ -20,7 +20,7 @@ function decodeBase64Url(value) {
 
 async function readGift(secret) {
   const key = await crypto.subtle.importKey("raw", decodeBase64Url(secret), "AES-GCM", false, ["decrypt"]);
-  const response = await fetch("./gift.bin?v=2");
+  const response = await fetch("./gift.bin?v=3");
   if (!response.ok) throw new Error("The letter could not be loaded.");
   const payload = new Uint8Array(await response.arrayBuffer());
   const plaintext = await crypto.subtle.decrypt(
